@@ -1,0 +1,135 @@
+{
+  "num_images": 135,
+  "threshold_results": {
+    "0.3": {
+      "average_iou": 0.128557,
+      "average_dice": 0.219924,
+      "per_class": {
+        "Benign": {
+          "num_images": 25,
+          "average_iou": 0.112785,
+          "average_dice": 0.199414
+        },
+        "Early": {
+          "num_images": 50,
+          "average_iou": 0.095989,
+          "average_dice": 0.173814
+        },
+        "Pre": {
+          "num_images": 47,
+          "average_iou": 0.19944,
+          "average_dice": 0.325744
+        },
+        "Pro": {
+          "num_images": 13,
+          "average_iou": 0.027884,
+          "average_dice": 0.054138
+        }
+      }
+    },
+    "0.4": {
+      "average_iou": 0.127851,
+      "average_dice": 0.219305,
+      "per_class": {
+        "Benign": {
+          "num_images": 25,
+          "average_iou": 0.116705,
+          "average_dice": 0.205336
+        },
+        "Early": {
+          "num_images": 50,
+          "average_iou": 0.096039,
+          "average_dice": 0.173847
+        },
+        "Pre": {
+          "num_images": 47,
+          "average_iou": 0.194761,
+          "average_dice": 0.319834
+        },
+        "Pro": {
+          "num_images": 13,
+          "average_iou": 0.029735,
+          "average_dice": 0.057557
+        }
+      }
+    },
+    "0.5": {
+      "average_iou": 0.124975,
+      "average_dice": 0.21515,
+      "per_class": {
+        "Benign": {
+          "num_images": 25,
+          "average_iou": 0.116782,
+          "average_dice": 0.205073
+        },
+        "Early": {
+          "num_images": 50,
+          "average_iou": 0.094809,
+          "average_dice": 0.171644
+        },
+        "Pre": {
+          "num_images": 47,
+          "average_iou": 0.187331,
+          "average_dice": 0.309629
+        },
+        "Pro": {
+          "num_images": 13,
+          "average_iou": 0.031309,
+          "average_dice": 0.060282
+        }
+      }
+    },
+    "0.6": {
+      "average_iou": 0.118401,
+      "average_dice": 0.20532,
+      "per_class": {
+        "Benign": {
+          "num_images": 25,
+          "average_iou": 0.113451,
+          "average_dice": 0.198404
+        },
+        "Early": {
+          "num_images": 50,
+          "average_iou": 0.094418,
+          "average_dice": 0.170702
+        },
+        "Pre": {
+          "num_images": 47,
+          "average_iou": 0.170719,
+          "average_dice": 0.28614
+        },
+        "Pro": {
+          "num_images": 13,
+          "average_iou": 0.031014,
+          "average_dice": 0.059569
+        }
+      }
+    },
+    "0.7": {
+      "average_iou": 0.107463,
+      "average_dice": 0.188131,
+      "per_class": {
+        "Benign": {
+          "num_images": 25,
+          "average_iou": 0.10582,
+          "average_dice": 0.184879
+        },
+        "Early": {
+          "num_images": 50,
+          "average_iou": 0.094164,
+          "average_dice": 0.169734
+        },
+        "Pre": {
+          "num_images": 47,
+          "average_iou": 0.145734,
+          "average_dice": 0.248972
+        },
+        "Pro": {
+          "num_images": 13,
+          "average_iou": 0.023407,
+          "average_dice": 0.045183
+        }
+      }
+    }
+  }
+}

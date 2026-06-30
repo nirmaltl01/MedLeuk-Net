@@ -1,0 +1,1088 @@
+{
+  "gradcam_threshold": 0.5,
+  "num_images": 135,
+  "average_iou": 0.124975,
+  "average_dice": 0.21515,
+  "per_image": [
+    {
+      "image": "WBC-Malignant-Early-325.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 1.0,
+      "iou": 0.060841,
+      "dice": 0.114703
+    },
+    {
+      "image": "WBC-Malignant-Early-607.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999984,
+      "iou": 0.1729,
+      "dice": 0.294824
+    },
+    {
+      "image": "WBC-Malignant-Pre-016.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.997412,
+      "iou": 0.104558,
+      "dice": 0.189321
+    },
+    {
+      "image": "WBC-Malignant-Pre-029.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.992988,
+      "iou": 0.186994,
+      "dice": 0.315072
+    },
+    {
+      "image": "WBC-Benign-459.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999699,
+      "iou": 0.111597,
+      "dice": 0.200786
+    },
+    {
+      "image": "WBC-Malignant-Early-613.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.998318,
+      "iou": 0.051736,
+      "dice": 0.098382
+    },
+    {
+      "image": "WBC-Malignant-Pro-420.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.999838,
+      "iou": 0.013895,
+      "dice": 0.02741
+    },
+    {
+      "image": "WBC-Malignant-Early-168.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999999,
+      "iou": 0.073445,
+      "dice": 0.136839
+    },
+    {
+      "image": "WBC-Malignant-Pre-318.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999845,
+      "iou": 0.160598,
+      "dice": 0.27675
+    },
+    {
+      "image": "WBC-Malignant-Pre-039.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.994403,
+      "iou": 0.194606,
+      "dice": 0.325808
+    },
+    {
+      "image": "WBC-Benign-021.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999884,
+      "iou": 0.122819,
+      "dice": 0.218769
+    },
+    {
+      "image": "WBC-Malignant-Early-336.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999998,
+      "iou": 0.081731,
+      "dice": 0.151111
+    },
+    {
+      "image": "WBC-Malignant-Early-675.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999991,
+      "iou": 0.131726,
+      "dice": 0.232788
+    },
+    {
+      "image": "WBC-Malignant-Early-497.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999999,
+      "iou": 0.111509,
+      "dice": 0.200645
+    },
+    {
+      "image": "WBC-Malignant-Pre-266.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999814,
+      "iou": 0.221809,
+      "dice": 0.363084
+    },
+    {
+      "image": "WBC-Malignant-Pre-759.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999902,
+      "iou": 0.187693,
+      "dice": 0.316063
+    },
+    {
+      "image": "WBC-Malignant-Early-012.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999998,
+      "iou": 0.123208,
+      "dice": 0.219386
+    },
+    {
+      "image": "WBC-Benign-088.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999892,
+      "iou": 0.078608,
+      "dice": 0.145758
+    },
+    {
+      "image": "WBC-Malignant-Early-258.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999995,
+      "iou": 0.123178,
+      "dice": 0.219339
+    },
+    {
+      "image": "WBC-Malignant-Pre-161.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999867,
+      "iou": 0.0589,
+      "dice": 0.111247
+    },
+    {
+      "image": "WBC-Malignant-Pro-690.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.999975,
+      "iou": 0.006634,
+      "dice": 0.013181
+    },
+    {
+      "image": "WBC-Malignant-Early-908.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999942,
+      "iou": 0.05658,
+      "dice": 0.1071
+    },
+    {
+      "image": "WBC-Malignant-Pre-921.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999915,
+      "iou": 0.15961,
+      "dice": 0.275283
+    },
+    {
+      "image": "WBC-Benign-100.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999969,
+      "iou": 0.121368,
+      "dice": 0.216464
+    },
+    {
+      "image": "WBC-Benign-189.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999782,
+      "iou": 0.122095,
+      "dice": 0.217621
+    },
+    {
+      "image": "WBC-Malignant-Pre-183.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999795,
+      "iou": 0.067707,
+      "dice": 0.126827
+    },
+    {
+      "image": "WBC-Malignant-Pre-748.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999772,
+      "iou": 0.232848,
+      "dice": 0.37774
+    },
+    {
+      "image": "WBC-Malignant-Pre-426.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999817,
+      "iou": 0.243724,
+      "dice": 0.391926
+    },
+    {
+      "image": "WBC-Malignant-Pre-546.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999774,
+      "iou": 0.114448,
+      "dice": 0.20539
+    },
+    {
+      "image": "WBC-Malignant-Early-691.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 1.0,
+      "iou": 0.063677,
+      "dice": 0.11973
+    },
+    {
+      "image": "WBC-Malignant-Pre-397.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.99965,
+      "iou": 0.187369,
+      "dice": 0.315604
+    },
+    {
+      "image": "WBC-Malignant-Pro-772.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.997928,
+      "iou": 0.036325,
+      "dice": 0.070104
+    },
+    {
+      "image": "WBC-Malignant-Early-427.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999986,
+      "iou": 0.102893,
+      "dice": 0.186588
+    },
+    {
+      "image": "WBC-Malignant-Early-835.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999998,
+      "iou": 0.067042,
+      "dice": 0.12566
+    },
+    {
+      "image": "WBC-Benign-309.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999758,
+      "iou": 0.251746,
+      "dice": 0.402232
+    },
+    {
+      "image": "WBC-Malignant-Early-380.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999999,
+      "iou": 0.112845,
+      "dice": 0.202805
+    },
+    {
+      "image": "WBC-Malignant-Early-842.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999924,
+      "iou": 0.096675,
+      "dice": 0.176306
+    },
+    {
+      "image": "WBC-Malignant-Early-556.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999803,
+      "iou": 0.066599,
+      "dice": 0.124881
+    },
+    {
+      "image": "WBC-Benign-122.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999808,
+      "iou": 0.074607,
+      "dice": 0.138854
+    },
+    {
+      "image": "WBC-Malignant-Early-929.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999994,
+      "iou": 0.150571,
+      "dice": 0.261733
+    },
+    {
+      "image": "WBC-Benign-271.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999785,
+      "iou": 0.112662,
+      "dice": 0.20251
+    },
+    {
+      "image": "WBC-Malignant-Pro-574.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.999923,
+      "iou": 0.04414,
+      "dice": 0.084548
+    },
+    {
+      "image": "WBC-Malignant-Early-090.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 1.0,
+      "iou": 0.06087,
+      "dice": 0.114754
+    },
+    {
+      "image": "WBC-Malignant-Pre-943.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999474,
+      "iou": 0.151626,
+      "dice": 0.263325
+    },
+    {
+      "image": "WBC-Malignant-Early-896.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999935,
+      "iou": 0.071864,
+      "dice": 0.134092
+    },
+    {
+      "image": "WBC-Malignant-Pre-364.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.998804,
+      "iou": 0.19562,
+      "dice": 0.327227
+    },
+    {
+      "image": "WBC-Malignant-Pre-814.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999724,
+      "iou": 0.184291,
+      "dice": 0.311226
+    },
+    {
+      "image": "WBC-Benign-344.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.9999,
+      "iou": 0.221277,
+      "dice": 0.36237
+    },
+    {
+      "image": "WBC-Malignant-Pro-768.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.999793,
+      "iou": 0.065538,
+      "dice": 0.123015
+    },
+    {
+      "image": "WBC-Malignant-Pre-516.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999915,
+      "iou": 0.239665,
+      "dice": 0.386661
+    },
+    {
+      "image": "WBC-Malignant-Pre-359.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999841,
+      "iou": 0.206333,
+      "dice": 0.342083
+    },
+    {
+      "image": "WBC-Malignant-Pre-608.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999757,
+      "iou": 0.228536,
+      "dice": 0.372046
+    },
+    {
+      "image": "WBC-Malignant-Early-302.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999999,
+      "iou": 0.067083,
+      "dice": 0.125732
+    },
+    {
+      "image": "WBC-Benign-103.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999099,
+      "iou": 0.03599,
+      "dice": 0.069479
+    },
+    {
+      "image": "WBC-Malignant-Early-160.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 1.0,
+      "iou": 0.087148,
+      "dice": 0.160324
+    },
+    {
+      "image": "WBC-Malignant-Early-769.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999999,
+      "iou": 0.085993,
+      "dice": 0.158368
+    },
+    {
+      "image": "WBC-Malignant-Pro-764.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.999847,
+      "iou": 0.043,
+      "dice": 0.082455
+    },
+    {
+      "image": "WBC-Malignant-Pro-731.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.995942,
+      "iou": 0.027659,
+      "dice": 0.05383
+    },
+    {
+      "image": "WBC-Benign-331.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999978,
+      "iou": 0.099179,
+      "dice": 0.180461
+    },
+    {
+      "image": "WBC-Malignant-Early-727.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.99999,
+      "iou": 0.093915,
+      "dice": 0.171704
+    },
+    {
+      "image": "WBC-Malignant-Pre-497.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.99908,
+      "iou": 0.170993,
+      "dice": 0.292047
+    },
+    {
+      "image": "WBC-Malignant-Pre-274.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999876,
+      "iou": 0.237921,
+      "dice": 0.384388
+    },
+    {
+      "image": "WBC-Malignant-Pre-416.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.998796,
+      "iou": 0.177341,
+      "dice": 0.301257
+    },
+    {
+      "image": "WBC-Malignant-Pre-781.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999173,
+      "iou": 0.259095,
+      "dice": 0.411557
+    },
+    {
+      "image": "WBC-Benign-360.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.99873,
+      "iou": 0.073232,
+      "dice": 0.136471
+    },
+    {
+      "image": "WBC-Malignant-Pre-245.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.998652,
+      "iou": 0.03019,
+      "dice": 0.05861
+    },
+    {
+      "image": "WBC-Benign-467.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.99956,
+      "iou": 0.173356,
+      "dice": 0.295487
+    },
+    {
+      "image": "WBC-Malignant-Pre-527.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.99974,
+      "iou": 0.181784,
+      "dice": 0.307644
+    },
+    {
+      "image": "WBC-Malignant-Early-792.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999999,
+      "iou": 0.16821,
+      "dice": 0.287979
+    },
+    {
+      "image": "WBC-Malignant-Pre-697.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.99978,
+      "iou": 0.255997,
+      "dice": 0.407639
+    },
+    {
+      "image": "WBC-Malignant-Pre-239.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.992881,
+      "iou": 0.025664,
+      "dice": 0.050043
+    },
+    {
+      "image": "WBC-Malignant-Pro-628.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.997794,
+      "iou": 0.009126,
+      "dice": 0.018086
+    },
+    {
+      "image": "WBC-Malignant-Pre-272.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999773,
+      "iou": 0.190608,
+      "dice": 0.320186
+    },
+    {
+      "image": "WBC-Benign-349.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999985,
+      "iou": 0.074454,
+      "dice": 0.13859
+    },
+    {
+      "image": "WBC-Benign-436.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.99999,
+      "iou": 0.096506,
+      "dice": 0.176024
+    },
+    {
+      "image": "WBC-Benign-504.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.99994,
+      "iou": 0.163524,
+      "dice": 0.281084
+    },
+    {
+      "image": "WBC-Malignant-Early-849.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999994,
+      "iou": 0.11273,
+      "dice": 0.202618
+    },
+    {
+      "image": "WBC-Malignant-Early-664.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999919,
+      "iou": 0.126547,
+      "dice": 0.224664
+    },
+    {
+      "image": "WBC-Malignant-Pre-894.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.998881,
+      "iou": 0.252035,
+      "dice": 0.402601
+    },
+    {
+      "image": "WBC-Benign-215.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999922,
+      "iou": 0.159691,
+      "dice": 0.275402
+    },
+    {
+      "image": "WBC-Malignant-Early-852.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 1.0,
+      "iou": 0.080124,
+      "dice": 0.14836
+    },
+    {
+      "image": "WBC-Malignant-Early-417.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999999,
+      "iou": 0.047604,
+      "dice": 0.090882
+    },
+    {
+      "image": "WBC-Malignant-Pre-141.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999862,
+      "iou": 0.060967,
+      "dice": 0.114926
+    },
+    {
+      "image": "WBC-Malignant-Pre-450.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999727,
+      "iou": 0.212107,
+      "dice": 0.34998
+    },
+    {
+      "image": "WBC-Benign-150.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999244,
+      "iou": 0.096325,
+      "dice": 0.175723
+    },
+    {
+      "image": "WBC-Malignant-Early-577.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999998,
+      "iou": 0.106827,
+      "dice": 0.193034
+    },
+    {
+      "image": "WBC-Malignant-Pre-251.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999992,
+      "iou": 0.040573,
+      "dice": 0.077982
+    },
+    {
+      "image": "WBC-Malignant-Pro-455.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.996984,
+      "iou": 0.034212,
+      "dice": 0.066161
+    },
+    {
+      "image": "WBC-Malignant-Early-898.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999995,
+      "iou": 0.046435,
+      "dice": 0.088749
+    },
+    {
+      "image": "WBC-Malignant-Pre-414.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.998727,
+      "iou": 0.150438,
+      "dice": 0.261531
+    },
+    {
+      "image": "WBC-Malignant-Early-475.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999998,
+      "iou": 0.078355,
+      "dice": 0.145324
+    },
+    {
+      "image": "WBC-Malignant-Early-268.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999998,
+      "iou": 0.113821,
+      "dice": 0.20438
+    },
+    {
+      "image": "WBC-Malignant-Early-035.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999941,
+      "iou": 0.075987,
+      "dice": 0.141241
+    },
+    {
+      "image": "WBC-Malignant-Early-285.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 1.0,
+      "iou": 0.072312,
+      "dice": 0.134871
+    },
+    {
+      "image": "WBC-Malignant-Early-397.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999847,
+      "iou": 0.133327,
+      "dice": 0.235284
+    },
+    {
+      "image": "WBC-Malignant-Pre-477.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999774,
+      "iou": 0.206257,
+      "dice": 0.341978
+    },
+    {
+      "image": "WBC-Malignant-Early-043.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999972,
+      "iou": 0.10404,
+      "dice": 0.188471
+    },
+    {
+      "image": "WBC-Malignant-Pre-170.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999881,
+      "iou": 0.243961,
+      "dice": 0.392232
+    },
+    {
+      "image": "WBC-Malignant-Pre-924.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999411,
+      "iou": 0.33596,
+      "dice": 0.502949
+    },
+    {
+      "image": "WBC-Malignant-Pre-891.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999305,
+      "iou": 0.283605,
+      "dice": 0.441889
+    },
+    {
+      "image": "WBC-Benign-414.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999986,
+      "iou": 0.057864,
+      "dice": 0.109399
+    },
+    {
+      "image": "WBC-Malignant-Early-922.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.998818,
+      "iou": 0.080549,
+      "dice": 0.149089
+    },
+    {
+      "image": "WBC-Malignant-Pre-311.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999808,
+      "iou": 0.215259,
+      "dice": 0.354261
+    },
+    {
+      "image": "WBC-Benign-258.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999882,
+      "iou": 0.200132,
+      "dice": 0.333516
+    },
+    {
+      "image": "WBC-Malignant-Pre-936.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999761,
+      "iou": 0.16603,
+      "dice": 0.284778
+    },
+    {
+      "image": "WBC-Malignant-Early-499.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999976,
+      "iou": 0.143087,
+      "dice": 0.250352
+    },
+    {
+      "image": "WBC-Malignant-Early-759.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999943,
+      "iou": 0.074257,
+      "dice": 0.138248
+    },
+    {
+      "image": "WBC-Malignant-Pre-888.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999765,
+      "iou": 0.257892,
+      "dice": 0.410038
+    },
+    {
+      "image": "WBC-Malignant-Early-545.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.990664,
+      "iou": 0.162442,
+      "dice": 0.279484
+    },
+    {
+      "image": "WBC-Malignant-Pre-493.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999415,
+      "iou": 0.206796,
+      "dice": 0.342719
+    },
+    {
+      "image": "WBC-Malignant-Early-016.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999999,
+      "iou": 0.11937,
+      "dice": 0.213281
+    },
+    {
+      "image": "WBC-Malignant-Pro-519.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.999793,
+      "iou": 0.03613,
+      "dice": 0.06974
+    },
+    {
+      "image": "WBC-Malignant-Pre-722.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999925,
+      "iou": 0.176267,
+      "dice": 0.299706
+    },
+    {
+      "image": "WBC-Benign-072.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999456,
+      "iou": 0.061638,
+      "dice": 0.116118
+    },
+    {
+      "image": "WBC-Malignant-Early-516.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999968,
+      "iou": 0.136191,
+      "dice": 0.239733
+    },
+    {
+      "image": "WBC-Malignant-Early-690.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999999,
+      "iou": 0.05465,
+      "dice": 0.103636
+    },
+    {
+      "image": "WBC-Malignant-Pre-739.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999753,
+      "iou": 0.260558,
+      "dice": 0.413401
+    },
+    {
+      "image": "WBC-Malignant-Early-957.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999973,
+      "iou": 0.095998,
+      "dice": 0.175178
+    },
+    {
+      "image": "WBC-Benign-107.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999965,
+      "iou": 0.147962,
+      "dice": 0.257782
+    },
+    {
+      "image": "WBC-Malignant-Pre-960.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999815,
+      "iou": 0.211148,
+      "dice": 0.348674
+    },
+    {
+      "image": "WBC-Malignant-Pre-377.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999593,
+      "iou": 0.232088,
+      "dice": 0.376739
+    },
+    {
+      "image": "WBC-Malignant-Early-605.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999995,
+      "iou": 0.08639,
+      "dice": 0.15904
+    },
+    {
+      "image": "WBC-Malignant-Pro-615.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.998961,
+      "iou": 0.027137,
+      "dice": 0.05284
+    },
+    {
+      "image": "WBC-Malignant-Pre-349.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999812,
+      "iou": 0.26982,
+      "dice": 0.424973
+    },
+    {
+      "image": "WBC-Malignant-Early-602.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999991,
+      "iou": 0.077976,
+      "dice": 0.144671
+    },
+    {
+      "image": "WBC-Malignant-Early-608.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999997,
+      "iou": 0.073856,
+      "dice": 0.137553
+    },
+    {
+      "image": "WBC-Malignant-Pre-440.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999836,
+      "iou": 0.166272,
+      "dice": 0.285134
+    },
+    {
+      "image": "WBC-Malignant-Early-776.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999946,
+      "iou": 0.096951,
+      "dice": 0.176764
+    },
+    {
+      "image": "WBC-Malignant-Pro-526.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.999825,
+      "iou": 0.022892,
+      "dice": 0.04476
+    },
+    {
+      "image": "WBC-Benign-131.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999889,
+      "iou": 0.039451,
+      "dice": 0.075907
+    },
+    {
+      "image": "WBC-Malignant-Early-253.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999999,
+      "iou": 0.054396,
+      "dice": 0.103179
+    },
+    {
+      "image": "WBC-Malignant-Early-754.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999969,
+      "iou": 0.103967,
+      "dice": 0.188351
+    },
+    {
+      "image": "WBC-Benign-373.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999985,
+      "iou": 0.085429,
+      "dice": 0.15741
+    },
+    {
+      "image": "WBC-Malignant-Pro-552.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.998895,
+      "iou": 0.040333,
+      "dice": 0.077539
+    },
+    {
+      "image": "WBC-Benign-152.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999984,
+      "iou": 0.138051,
+      "dice": 0.242609
+    }
+  ]
+}

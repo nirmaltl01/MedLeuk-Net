@@ -1,0 +1,5 @@
+Class,Valid Test Images,Correct Predictions,Classification Accuracy (%),Average Grad-CAM IoU,Average Grad-CAM Dice,Minimum IoU,Maximum IoU
+Benign,25,25,100.0,0.1168,0.2051,0.036,0.2517
+Early,50,50,100.0,0.0948,0.1716,0.0464,0.1729
+Pre,47,47,100.0,0.1873,0.3096,0.0257,0.336
+Pro,13,13,100.0,0.0313,0.0603,0.0066,0.0655

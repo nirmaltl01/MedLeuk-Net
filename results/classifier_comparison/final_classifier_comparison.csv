@@ -1,0 +1,5 @@
+Model,Test Accuracy (%),Weighted Precision (%),Weighted Recall (%),Weighted F1-score (%)
+resnet18,99.39,99.41,99.39,99.39
+resnet34,100.0,100.0,100.0,100.0
+resnet50,100.0,100.0,100.0,100.0
+efficientnet_b0,98.77,98.8,98.77,98.77

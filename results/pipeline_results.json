@@ -1,0 +1,26 @@
+[
+  {
+    "true_class": "Benign",
+    "pred_class": "Benign",
+    "confidence": 0.9999997615814209,
+    "correct": true
+  },
+  {
+    "true_class": "Early",
+    "pred_class": "Early",
+    "confidence": 0.9999996423721313,
+    "correct": true
+  },
+  {
+    "true_class": "Pre",
+    "pred_class": "Pre",
+    "confidence": 0.9454944133758545,
+    "correct": true
+  },
+  {
+    "true_class": "Pro",
+    "pred_class": "Pro",
+    "confidence": 0.9963403940200806,
+    "correct": true
+  }
+]

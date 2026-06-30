@@ -1,0 +1,88 @@
+{
+  "gradcam_threshold": 0.5,
+  "num_images": 10,
+  "average_iou": 0.113117,
+  "average_dice": 0.197989,
+  "per_image": [
+    {
+      "image": "WBC-Malignant-Early-325.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 1.0,
+      "iou": 0.060841,
+      "dice": 0.114703
+    },
+    {
+      "image": "WBC-Malignant-Early-607.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999984,
+      "iou": 0.1729,
+      "dice": 0.294824
+    },
+    {
+      "image": "WBC-Malignant-Pre-016.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.997412,
+      "iou": 0.104558,
+      "dice": 0.189321
+    },
+    {
+      "image": "WBC-Malignant-Pre-029.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.992988,
+      "iou": 0.186994,
+      "dice": 0.315072
+    },
+    {
+      "image": "WBC-Benign-459.jpg",
+      "true_class": "Benign",
+      "predicted_class": "Benign",
+      "confidence": 0.999699,
+      "iou": 0.111597,
+      "dice": 0.200786
+    },
+    {
+      "image": "WBC-Malignant-Early-613.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.998318,
+      "iou": 0.051736,
+      "dice": 0.098382
+    },
+    {
+      "image": "WBC-Malignant-Pro-420.jpg",
+      "true_class": "Pro",
+      "predicted_class": "Pro",
+      "confidence": 0.999838,
+      "iou": 0.013895,
+      "dice": 0.02741
+    },
+    {
+      "image": "WBC-Malignant-Early-168.jpg",
+      "true_class": "Early",
+      "predicted_class": "Early",
+      "confidence": 0.999999,
+      "iou": 0.073445,
+      "dice": 0.136839
+    },
+    {
+      "image": "WBC-Malignant-Pre-318.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.999845,
+      "iou": 0.160598,
+      "dice": 0.27675
+    },
+    {
+      "image": "WBC-Malignant-Pre-039.jpg",
+      "true_class": "Pre",
+      "predicted_class": "Pre",
+      "confidence": 0.994403,
+      "iou": 0.194606,
+      "dice": 0.325808
+    }
+  ]
+}

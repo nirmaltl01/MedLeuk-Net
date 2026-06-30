@@ -1,0 +1,5 @@
+Class,Images,Correct predictions,Classification accuracy (%),Average IoU,Average Dice
+Benign,25,25,100.0,0.1168,0.2051
+Early,50,50,100.0,0.0948,0.1716
+Pre,47,47,100.0,0.1873,0.3096
+Pro,13,13,100.0,0.0313,0.0603

@@ -1,0 +1,4 @@
+Example,Image,True class,Predicted class,Confidence,IoU,Dice
+Lowest IoU,WBC-Malignant-Pro-690.jpg,Pro,Pro,0.999975,0.006634,0.013181
+Median IoU,WBC-Benign-459.jpg,Benign,Benign,0.999699,0.111597,0.200786
+Highest IoU,WBC-Malignant-Pre-924.jpg,Pre,Pre,0.999411,0.33596,0.502949

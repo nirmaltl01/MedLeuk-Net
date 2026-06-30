@@ -1,0 +1,40 @@
+===========================================================================
+FINAL QUANTITATIVE GRAD-CAM EXPLAINABILITY RESULTS
+===========================================================================
+
+OVERALL SUMMARY
+---------------------------------------------------------------------------
+                                       Metric   Value
+ Eligible test images with valid pseudo-masks     135
+        Grad-CAM threshold (primary analysis)     0.5
+          Average Grad-CAM vs pseudo-mask IoU   0.125
+         Average Grad-CAM vs pseudo-mask Dice  0.2152
+Correct classifications among eligible images 135/135
+
+PER-CLASS GRAD-CAM VS PSEUDO-MASK OVERLAP
+---------------------------------------------------------------------------
+ Class  Images  Correct predictions  Classification accuracy (%)  Average IoU  Average Dice
+Benign      25                   25                        100.0       0.1168        0.2051
+ Early      50                   50                        100.0       0.0948        0.1716
+   Pre      47                   47                        100.0       0.1873        0.3096
+   Pro      13                   13                        100.0       0.0313        0.0603
+
+THRESHOLD SENSITIVITY
+---------------------------------------------------------------------------
+ Grad-CAM threshold  Average IoU  Average Dice
+                0.3     0.128557      0.219924
+                0.4     0.127851      0.219305
+                0.5     0.124975      0.215150
+                0.6     0.118401      0.205320
+                0.7     0.107463      0.188131
+
+REPRESENTATIVE EXAMPLES
+---------------------------------------------------------------------------
+    Example                     Image True class Predicted class  Confidence      IoU     Dice
+ Lowest IoU WBC-Malignant-Pro-690.jpg        Pro             Pro    0.999975 0.006634 0.013181
+ Median IoU        WBC-Benign-459.jpg     Benign          Benign    0.999699 0.111597 0.200786
+Highest IoU WBC-Malignant-Pre-924.jpg        Pre             Pre    0.999411 0.335960 0.502949
+
+INTERPRETATION NOTE
+---------------------------------------------------------------------------
+Pseudo-masks are automatically generated segmentation masks, not expert clinical ground-truth annotations. Therefore, IoU and Dice represent approximate spatial consistency between Grad-CAM attention and pseudo-mask regions, not clinical localization accuracy.

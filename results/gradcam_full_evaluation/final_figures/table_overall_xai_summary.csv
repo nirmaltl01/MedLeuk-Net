@@ -1,0 +1,6 @@
+Metric,Value
+Eligible test images with valid pseudo-masks,135
+Grad-CAM threshold (primary analysis),0.5
+Average Grad-CAM vs pseudo-mask IoU,0.125
+Average Grad-CAM vs pseudo-mask Dice,0.2152
+Correct classifications among eligible images,135/135
